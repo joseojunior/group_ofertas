@@ -1,0 +1,36 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "disparo-oferta-piloto",
+  "main": "apps/worker/src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true,
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "disparo-piloto",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations",
+    },
+  ],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "disparo-piloto" }],
+  "vars": {
+    "MODE": "pilot",
+    "ACCESS_TEAM": "",
+    "ACCESS_AUD": "",
+    "CREDENTIAL_ADMINS": "",
+    "ENABLE_PILOT": "no",
+    "TEST_TARGETS": "",
+    "UAZ_URL": "",
+    "UAZ_INSTANCE": "",
+    "ORK_INBOX_ID": "",
+    "R2_ENDPOINT": "",
+  },
+  "triggers": { "crons": ["* * * * *"] },
+}

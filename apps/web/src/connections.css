@@ -1,0 +1,280 @@
+.settingsTabs {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid var(--line);
+  margin: 0 0 19px;
+  max-width: 810px;
+}
+.settingsTabs a,
+.configureCall a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 565;
+}
+.settingsTabs a {
+  color: var(--muted);
+  padding: 0 1px 13px;
+}
+.settingsTabs a[aria-current] {
+  color: #374cd8;
+  box-shadow: 0 2px #4256e9;
+}
+.connections,
+.accessForm,
+.groupShortcut {
+  max-width: 960px;
+}
+.connections .connection {
+  gap: 12px;
+}
+.connection .stack {
+  min-width: 186px;
+}
+.providerIcon,
+.providerIcon .shop {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+}
+.providerIcon .ml {
+  border-radius: 100%;
+}
+.providerIcon > svg {
+  width: 30px;
+  height: 30px;
+}
+.providerIcon .shop svg {
+  height: 21px;
+  width: 21px;
+}
+.accessForm {
+  max-width: 630px;
+  display: grid;
+  gap: 17px;
+}
+.accessForm .flex > svg,
+.manualChoice,
+.picker .ghost,
+.groupRow.picked .chooseGroup {
+  color: #3549cf;
+}
+.accessForm .flex .badge {
+  margin-left: auto;
+}
+.accessForm label small {
+  font-weight: 440;
+}
+.accessForm .secretHint {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  line-height: 1.45;
+}
+.accessForm .connectionResult {
+  border-top: 1px solid var(--line);
+  padding-top: 17px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.accessForm .connectionResult p {
+  flex: 1;
+  min-width: 150px;
+}
+.accessForm .remove {
+  color: #9b3048;
+  justify-self: start;
+}
+.groupShortcut,
+.configureCall {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 18px 22px;
+  margin-bottom: 16px;
+}
+.groupShortcut {
+  max-width: none;
+}
+.groupShortcut > svg {
+  width: 26px;
+  height: 26px;
+}
+.configureCall {
+  padding: 16px;
+  background: #f3f6ff;
+  margin: 0;
+  border-radius: 9px;
+  color: #374bd3;
+}
+.configureCall strong {
+  font-size: 13px;
+}
+button.manualChoice {
+  align-self: flex-start;
+  color: #364ace;
+  font-size: 12.5px;
+  min-height: 22px;
+}
+.picker {
+  min-width: 0;
+  display: grid;
+  gap: 10px;
+}
+.picker .flex {
+  justify-content: space-between;
+}
+.picker h3 {
+  margin: 0;
+}
+.groupQuery {
+  position: relative;
+}
+.groupQuery svg {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+}
+.groupQuery input {
+  padding-left: 36px;
+}
+.groupList {
+  max-height: 266px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  scrollbar-width: thin;
+}
+.groupList > p,
+.groupList > .warn {
+  padding: 15px;
+  margin: 0;
+}
+.groupRow {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding-right: 10px;
+}
+.groupRow + .groupRow {
+  border-top: 1px solid var(--line);
+}
+.groupRow .chooseGroup {
+  justify-content: flex-start;
+  gap: 12px;
+  text-align: left;
+  background: none;
+  white-space: normal;
+  flex: 1;
+  min-width: 0;
+  border: none;
+  min-height: 57px;
+  border-radius: 0;
+  padding: 9px 12px;
+  color: var(--muted);
+}
+.groupRow.picked {
+  background: #edf2ff;
+}
+.groupRow .stack {
+  min-width: 0;
+  gap: 1px;
+}
+.groupRow .stack strong {
+  font-weight: 610;
+}
+.groupRow .stack small {
+  font-weight: 440;
+}
+.groupRow .chooseGroup:focus-visible {
+  outline-offset: -3px;
+}
+.groupRow .chooseGroup:disabled {
+  opacity: 0.8;
+}
+.form input:read-only {
+  color: #505f78;
+  background: #f4f6fb;
+}
+@media (max-width: 650px) {
+  .connection .actions {
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  .connection .actions button,
+  .accessForm .actions button {
+    padding-inline: 10px;
+  }
+  .accessForm,
+  .connections {
+    min-width: 0;
+  }
+  .accessForm .actions {
+    flex-wrap: wrap;
+  }
+  .accessForm .connectionResult {
+    align-items: flex-start;
+  }
+  .groupShortcut,
+  .configureCall {
+    padding: 15px;
+    gap: 11px;
+  }
+  .groupShortcut button {
+    width: 100%;
+  }
+  .groupRow .chooseGroup {
+    padding: 9px;
+    gap: 6px;
+  }
+  .groupRow .chooseGroup > svg:first-child {
+    display: none;
+  }
+  .groupRow .chooseGroup > small {
+    max-width: 70px;
+    text-align: right;
+  }
+}
+
+.inboxSearch {
+  display: grid;
+  gap: 10px;
+  border-block: 1px solid var(--line);
+  padding: 16px 0;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.inboxSearch .flex {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.inboxSearch strong {
+  font-size: 13px;
+  font-weight: 610;
+}
+.inboxSearch .flex button {
+  min-height: 34px;
+  color: #3448cd;
+  padding-inline: 11px;
+}
+.inboxSearch select {
+  width: 100%;
+  text-overflow: ellipsis;
+}
+@media (max-width: 480px) {
+  .inboxSearch .flex button {
+    width: 100%;
+  }
+  .accessForm .actions {
+    gap: 6px;
+  }
+}
